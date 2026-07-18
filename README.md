@@ -1,18 +1,28 @@
-## Getting Started
+# Ride Sharing System
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+A Java-based Ride Sharing System developed as a university semester project with an interactive GUI. The system allows users to register, log in, create and search for rides, and manage ride-related information.
 
-## Folder Structure
+## Features
 
-The workspace contains two folders by default, where:
+* User Registration and Login
+* Create and Manage Rides
+* Search for Available Rides
+* Driver and Passenger Management
+* Interactive GUI
+* Object-Oriented Programming Concepts
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Technologies Used
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+* Java
+* Java GUI (Swing/JavaFX)
+* Object-Oriented Programming (OOP)
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## Project Purpose
 
-## Dependency Management
+This project was developed as a university semester project to demonstrate the practical implementation of Java programming, Object-Oriented Programming, GUI development, and software design concepts.
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## Authors
+
+**Mobeen Hassan**
+
+University Semester Project
